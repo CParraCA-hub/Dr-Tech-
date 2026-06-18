@@ -1,6 +1,3 @@
-# Dr-Tech-
-Proyecto académico basado en un emprendimiento tecnológico, con modelado de datos, lógica de negocio y conceptos de programación orientada a objetos.
-
 # DR Tech
 
 DR Tech es un proyecto académico basado en un emprendimiento tecnológico, desarrollado como ejercicio de integración entre programación orientada a objetos, gestión de información y modelado de bases de datos.
